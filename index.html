@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Delivery Exception Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <h1>Delivery Exception Management Dashboard</h1>
+    <section class="form-section">
+        <h2>Report Delivery Issue</h2>
+        <form id="exceptionForm">
+            <input type="text" id="deliveryId" placeholder="Delivery ID" required>
+            <input type="text" id="customerName" placeholder="Customer Name" required>
+
+            <select id="issueType" required>
+                <option value="">Select Issue Type</option>
+                <option>Address Not Found</option>
+                <option>Customer Not Available</option>
+                <option>Payment Issue</option>
+                <option>Package Damaged</option>
+            </select>
+
+            <div class="priority">
+                <label><input type="radio" name="priority" value="Low" required> Low</label>
+                <label><input type="radio" name="priority" value="Medium"> Medium</label>
+                <label><input type="radio" name="priority" value="High"> High</label>
+            </div>
+
+            <textarea id="notes" placeholder="Enter issue details here"></textarea>
+
+            <button type="submit">Submit Issue</button>
+        </form>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters">
+        <select id="filterIssue">
+            <option value="All">All Issues</option>
+            <option>Address Not Found</option>
+            <option>Customer Not Available</option>
+            <option>Payment Issue</option>
+            <option>Package Damaged</option>
+        </select>
+
+        <select id="filterStatus">
+            <option value="All">All Status</option>
+            <option value="Open">Open</option>
+            <option value="Resolved">Resolved</option>
+        </select>
+    </section>
+
+    <!-- Dashboard Table -->
+    <section>
+        <table>
+            <thead>
+                <tr>
+                    <th>Delivery ID</th>
+                    <th>Customer Name</th>
+                    <th>Issue Type</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+            </tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

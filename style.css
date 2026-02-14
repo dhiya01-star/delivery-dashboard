@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(mommy1bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 20px;
+
+}
+
+h1 {
+    text-align: center;
+    color: #e7ecf0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: oblique;
+    font-feature-settings: "abvf";
+}
+
+section {
+    background: rgba(231, 235, 236, 0.222);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.form-section h2 {
+    margin-bottom: 15px;
+    color: #eceef0;
+}
+
+.form-section form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-section textarea {
+    grid-column: span 2;
+}
+
+.form-section button {
+    grid-column: span 2;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 6px;
+}
+
+input,
+select,
+textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #f6ee98;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1e88e5;
+    box-shadow: 0 0 4px rgba(108, 115, 4, 0.4);
+}
+
+.priority {
+    grid-column: span 2;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+}
+
+button {
+    background-color: #074189;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #51a5f9;
+}
+
+button:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+button:hover {
+    background-color: #0dd391;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+thead {
+    background-color: #f1f5f9;
+}
+
+th {
+    text-transform: uppercase;
+    font-size: 12px;
+    color: #060606;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    width: fit-content;
+    text-align: center;
+}
+
+.resolved {
+    background-color: #2dda3c;
+}
+
+.high-priority {
+    background-color: #ffebee;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.filters select {
+    min-width: 200px;
+}
+
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+    background-color: #243045;
+    border-color: #374151;
+}
+
+.dark-mode thead {
+    background-color: #1f2937;
+}
+
+.dark-mode th {
+    color: #e5e7eb;
+}
